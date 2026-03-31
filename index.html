@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>AI Freelance Hub</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+  <!-- PAGE 1 -->
+  <div class="page active" id="page1">
+
+  <!-- HERO -->
+  <div class="hero">
+
+    <div class="badge">🚀 AI-Powered Freelance Platform</div>
+
+    <h1>
+      Get Matched with <span class="gradient-text">Top AI Freelance Roles</span>
+    </h1>
+
+    <p class="subtitle">
+      Our intelligent system evaluates your skills and matches you with high-paying 
+      global freelance opportunities in seconds.
+    </p>
+
+    <div class="stats">
+      <div><strong>10,000+</strong><span>Applicants...ONLY ONE CHANCE PER GMAIL</span></div>
+      <div><strong>500+</strong><span>Active C..s</span></div>
+      <div><strong>01.04.26 - 10 A.M.</strong><span>Apply Before It's Too Late</span></div>
+    </div>
+
+    <button onclick="nextPage(2)">Start Assessment</button>
+
+  </div>
+
+  <!-- FEATURES -->
+  <div class="features">
+    <div class="feature-card">
+      <h3>AI Matching</h3>
+      <p>Advanced AI matches you with the best roles instantly.</p>
+    </div>
+
+    <div class="feature-card">
+      <h3>Global Clients</h3>
+      <p>Work with top startups and companies worldwide.</p>
+    </div>
+
+    <div class="feature-card">
+      <h3>Fast Selection</h3>
+      <p>Get shortlisted within minutes using our smart system.</p>
+    </div>
+  </div>
+
+</div>
+  <!-- PAGE 2 -->
+  <div class="page" id="page2">
+    <h2>Quick Assessment</h2>
+
+    <div class="question">
+      <p>What is the time complexity of the following code?</p>
+      <p>for i in range(n):<br>
+         for j in range(i, n):<br>
+        print(i, j)</p>
+      <label><input type="radio" name="q1"><span>O(n)</span></label>
+      <label><input type="radio" name="q1"><span>O(n log n)</span></label>
+      <label><input type="radio" name="q1"><span>O(n²)</span></label>
+      <label><input type="radio" name="q1"><span>O(2ⁿ)</span></label>
+    </div>
+
+    <div class="question">
+      <p>What will be the output?</p>
+      <p>console.log("Start");<br>
+        setTimeout(() => {
+  console.log("Inside");
+}, 0);<br>
+console.log("End");</p>
+      <label><input type="radio" name="q2"><span>Start, End, Inside</span></label>
+      <label><input type="radio" name="q2"><span>Start, Inside, End</span></label>
+      <label><input type="radio" name="q2"><span>Inside, Start, End</span></label>
+      <label><input type="radio" name="q2"><span>End, Start, Inside</span></label>
+    </div>
+
+    <div class="question">
+      <p>Which SQL query is the most efficient to fetch unique values from a column?</p>
+      <label><input type="radio" name="q3"><span>SELECT * FROM table GROUP BY column</span></label>
+      <label><input type="radio" name="q3"><span>SELECT DISTINCT column FROM table</span></label>
+      <label><input type="radio" name="q3"><span>SELECT UNIQUE column FROM table</span></label>
+      <label><input type="radio" name="q3"><span>SELECT column FROM table WHERE UNIQUE </span></label>
+    </div>
+
+    <div class="question">
+      <p>A website is loading very slowly. What should you check FIRST?</p>
+      <label><input type="radio" name="q4"><span>Rewrite the entire codebase</span></label>
+      <label><input type="radio" name="q4"><span>Check browser DevTools (Network & Performance tab)</span></label>
+      <label><input type="radio" name="q4"><span>Change programming language</span></label>
+      <label><input type="radio" name="q4"><span>Add more features</span></label>
+    </div>
+
+    <div class="question">
+      <p>Which data structure is best for implementing a LRU (Least Recently Used) cache?</p>
+      <label><input type="radio" name="q5"><span>Stack</span></label>
+      <label><input type="radio" name="q5"><span>Queue</span></label>
+      <label><input type="radio" name="q5"><span>HashMap + Doubly Linked List</span></label>
+      <label><input type="radio" name="q5"><span>Array</span></label>
+    </div>
+
+    <button onclick="analyzePage2()">Submit Assessment</button>
+
+    <div class="loader hidden" id="loader2">Analyzing your responses...</div>
+    <div class="result hidden" id="result2">
+      ✅ Score: 5/5 <br>
+      You are in the top 100 candidates this week out of 10,000 applicants. Getting you on next page in few seconds...
+    </div>
+  </div>
+
+  <!-- PAGE 3 -->
+  <div class="page " id="page3">
+    <h2>Final HR Round</h2>
+
+    <div class="question">
+      <p>Did you use AI in the previous round?</p>
+      <label><input type="radio" name="q6"><span>Yes</span></label>
+      <label><input type="radio" name="q6"><span>No</span></label>
+      <label><input type="radio" name="q6"><span>Maybe</span></label>
+      <label><input type="radio" name="q6"><span>Main Nhi Bataunga</span></label>
+    </div>
+
+    <div class="question">
+      <p>Why should we select you?</p>
+      <label><input type="radio" name="q7"><span>I deliver results with use of AI</span></label>
+      <label><input type="radio" name="q7"><span>I have strong work ethic...yes it's true</span></label>
+      <label><input type="radio" name="q7"><span>I adapt quickly</span></label>
+      <label><input type="radio" name="q7"><span>Because I clicked apply</span></label>
+    </div>
+
+    <div class="question">
+      <p>What makes you stand out?</p>
+      <label><input type="radio" name="q8"><span>My Height</span></label>
+      <label><input type="radio" name="q8"><span>Voice</span></label>
+      <label><input type="radio" name="q8"><span>Eyes</span></label>
+      <label><input type="radio" name="q8"><span>I will show in Interview</span></label>
+    </div>
+
+    <button onclick="analyzePage3()">Submit Final Round</button>
+
+    <div class="loader hidden" id="loader3">Evaluating responses...</div>
+    <div class="result hidden" id="result3">
+      ✅ Score: 3/3 <br>
+      Exceptional performance. Getting you on next page in few seconds...
+    </div>
+  </div>
+
+  <!-- PAGE 4 -->
+  <div class="page" id="page4">
+    <h2>Congratulations 🎉</h2>
+    <p class="subtitle">
+      You have successfully passed our AI screening process.
+      Our system is now assigning you the most suitable role.
+    </p>
+
+    <button onclick="finalSelection()">View Selected Role</button>
+
+    <div class="loader hidden" id="loader4">Matching your profile with opportunities...</div>
+  </div>
+
+  <!-- PAGE 5 -->
+ <div class="page" id="page5">
+
+  <div class="final-hero">
+
+    <div class="badge final-badge">🎯 Final Selection Result</div>
+
+    <h1 class="boom">Congratulations 🎉</h1>
+
+    <p class="subtitle">
+      Based on our advanced AI evaluation, you have been successfully selected for a role.
+    </p>
+
+    <div class="reveal-box">
+<p class="loading-text" id="finalLoading">Finalizing your role...</p>
+    </div>
+
+    <div class="final-result hidden" id="finalResult">
+      <h2 class="highlight">APRIL FOOLS BAKRA 🐐</h2>
+
+      <p class="joke">Our AI analyzed everything... just to prank you.</p>
+      <p class="joke">Top 100 out of 10,000? Yes — in getting fooled 😄</p>
+      <p class="joke">Don’t worry, your skills are real… this offer wasn’t.</p>
+
+      <p class="final">Happy April Fool’s Day 😎</p>
+    </div>
+
+    <button class="creator-btn">❤️ Made by Shresth Raj</button>
+
+  </div>
+
+</div>
+
+</div>
+<div id="overlay" class="overlay hidden">
+  <div class="overlay-box">
+    <div class="spinner"></div>
+    <p id="overlayText">Analyzing...</p>
+  </div>
+</div>
+<audio id="faahSound" src="faahhhhh.mp3" preload="auto"></audio>
+<script src="script.js"></script>
+</body>
+</html>
